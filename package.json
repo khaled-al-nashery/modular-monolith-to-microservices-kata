@@ -1,0 +1,21 @@
+{
+  "name": "modular-monolith-to-microservices-kata",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency TypeScript kata evolving a Modular Monolith into HTTP Microservices via Port/Adapter swap, with boundary checks, 500-checkout benchmark, and Idempotency-Key fault isolation.",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "check:boundaries": "node src/check-boundaries.ts",
+    "bench": "node src/benchmark.ts",
+    "demo": "node src/demo.ts",
+    "test": "node --test test/kata.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
